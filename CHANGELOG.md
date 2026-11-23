@@ -3,6 +3,12 @@
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 versioning `<foundry-major>.<YYMM>.<patch>`.
 
+## Unreleased
+
+### Changed
+- **The receipt closes with "Got it".** In English the button under a receipt said
+  "Right", which read like a direction rather than an answer.
+
 ## 14.2611.3 - 2026-11-22
 
 ### Fixed

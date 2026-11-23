@@ -340,7 +340,7 @@
   "SHOPS.Tisch.AbgeraeumtTitel": "Table cleared",
   "SHOPS.Tisch.AbgeraeumtText": "The gamemaster ended the trade with {person}. Nothing changed hands.",
   "SHOPS.Tisch.ErfolgTitel": "Trade done",
-  "SHOPS.Tisch.ErfolgOk": "Right",
+  "SHOPS.Tisch.ErfolgOk": "Got it",
   "SHOPS.Tausch.ErfolgText": "<strong>{a}</strong> gave: {wasA}<br><strong>{b}</strong> gave: {wasB}",
   "SHOPS.Tisch.AbbruchText": "\"{was}\" was promised but was no longer there when the trade closed. Nothing changed hands, no goods and no coin. What lies on the table stays there until the trade is done.",
   "SHOPS.Tisch.AbbruchVerstanden": "Understood",
