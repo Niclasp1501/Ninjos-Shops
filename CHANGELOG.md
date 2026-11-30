@@ -9,6 +9,14 @@ versioning `<foundry-major>.<YYMM>.<patch>`.
 - **The receipt closes with "Got it".** In English the button under a receipt said
   "Right", which read like a direction rather than an answer.
 
+### Premium
+- **Shop Premium is out.** It adds auctions with a clock and bids from the tablets,
+  shown large on the display at the table, and orders and commissions with a deposit
+  and a waiting time in game time.
+- **A minimized bidding window stays minimized** while new bids come in.
+
+Shop Premium is available to supporters on [Patreon](https://www.patreon.com/ninjosforge).
+
 ## 14.2611.3 - 2026-11-22
 
 ### Fixed
